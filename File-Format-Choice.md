@@ -1,5 +1,3 @@
-## colonialFall Wiki
-# File Format Choice
 Before downloading maps, you may want to select a file type so that you don't have to download three files per map. This page contains a brief summary of each type and why you might want to use it.
 
 ### Illustrator Files (.ai)
