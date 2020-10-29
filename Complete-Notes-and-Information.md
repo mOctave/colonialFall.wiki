@@ -45,3 +45,23 @@ Nations denoted by numbers:
 7 - Texas (The Republic of Texas)
 
 The United Provinces of Central America collapsed around 1840. It is shown as collapsed here. Africa was still a total mess in 1840. I have divided up Africa slightly more and removed Barbary from the Ottoman Empire, but this is fairly close to guesswork as reliable sources are almost impossible to find. Some small islands may be the wrong colour, but I think things are mostly correct.
+
+## 1860
+
+Nations denoted by numbers:
+
+1 - Prussia
+
+2 - Switzerland
+
+3 - Hungary (Austria-Hungary)
+
+4 - Abyssinia (Modern-Day Ethiopia), a province of Ethiopia in 1620.
+
+5 - Ethiopia
+
+6 - Greece
+
+7 - Yucatán
+
+The Yucatán peninsula had rebelled just before 1860 and its being part of Mexico at that point was debatable. Texas had joined the United States by 1860, and Africa was STILL a total mess. I have divided up Africa slightly more, but, as on the 1840 map, this is fairly close to guesswork as reliable sources are almost impossible to find. Some small islands may be the wrong colour, but I think things are mostly correct.
