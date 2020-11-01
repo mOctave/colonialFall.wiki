@@ -1,0 +1,1 @@
+To access the map viewer, follow the link on the "Code" home page. Use arrow keys to change which map is displayed above the horizontal rule. All other maps will remain below the horizontal rule. If the map you are looking for cannot be found, no map will be displayed above the rule.  If this is the case, return to a different map that does exist.
