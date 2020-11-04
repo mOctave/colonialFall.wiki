@@ -56,7 +56,7 @@ Nations denoted by numbers:
 
 3 - Hungary (Austria-Hungary)
 
-4 - Abyssinia (Modern-Day Ethiopia), a province of Ethiopia in 1620.
+4 - Abyssinia (Modern-Day Ethiopia), a province of Ethiopia in 1860.
 
 5 - Ethiopia
 
@@ -65,3 +65,23 @@ Nations denoted by numbers:
 7 - Yucatán
 
 The Yucatán peninsula had rebelled just before 1860 and its being part of Mexico at that point was debatable. Texas had joined the United States by 1860, and Africa was STILL a total mess. I have divided up Africa slightly more, but, as on the 1840 map, this is fairly close to guesswork as reliable sources are almost impossible to find. Some small islands may be the wrong colour, but I think things are mostly correct.
+
+## 1880
+
+Nations denoted by numbers:
+
+1 - Prussia
+
+2 - Switzerland
+
+3 - Hungary (Austria-Hungary)
+
+4 - Abyssinia (Modern-Day Ethiopia), a province of Ethiopia in 1880.
+
+5 - Ethiopia
+
+6 - Greece
+
+7 - Yucatán
+
+Between 1860 and 1880, Canada became independent from the United Kingdom, but other than that not much else happened. Africa was still a mess.
