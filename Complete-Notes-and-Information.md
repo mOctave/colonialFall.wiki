@@ -62,9 +62,10 @@ Regions denoted by numbers:
 8 - Alaska (US)  
 9 - Romania  
 10 - Serbia  
-11 - Montenegro
+11 - Montenegro  
+12 - Luxembourg  
 
-Between 1860 and 1880, Canada became independent from the United Kingdom and the Ottoman Empire continued to crumble, but other than that not much else happened. Africa was still a mess.
+Between 1860 and 1880, Canada became independent from the United Kingdom and the Ottoman Empire continued to crumble, but other than that not much else happened. The United States bought Alaska from Russia. Africa was still a mess.
 
 ## 1900
 
@@ -72,7 +73,7 @@ Regions denoted by numbers:
 1 - Switzerland  
 2 - Hungary (Austria-Hungary)  
 3 - Abyssinia (Modern-Day Ethiopia)  
-4 - Ethiopia  
+4 - Luxembourg  
 5 - Greece  
 6 - Liberia  
 7 - Yucatán  
@@ -86,4 +87,33 @@ Regions denoted by numbers:
 15 - Crete  
 16 - South African Republic  
 
-In the events leading up to 1900, Germany began to colonize, and Africa began to get divided up. By 1900 Sub-Saharan Africa was no longer such a mess, although Northern Africa was still slightly ambiguous. By 1900 many regions had gained independence or recognition.
+In the events leading up to 1900, Germany began to colonize, and Africa began to get divided up. By 1900 Sub-Saharan Africa was no longer such a mess, although Northern Africa was still slightly ambiguous. By 1900 many regions had gained independence or recognition, with the exception of Africa, which remained colonial for more than half a century.
+
+## 1920
+
+Regions denoted by numbers:  
+1 - Switzerland  
+2a - Hungary  
+2b - Austria  
+3 - Abyssinia (Modern-Day Ethiopia)  
+4 - Luxembourg  
+5 - Greece  
+6 - Liberia  
+8 - Alaska (US)  
+9 - Romania  
+10 - Yugoslavia  
+11 - Albania  
+12 - Puerto Rico (US)  
+13 - Vanuatu (British-French Condominium)  
+14 - Philippines (US)  
+15 - Czechslovakia  
+16 - Bulgaria  
+17 - Poland  
+18 - Finland  
+19 - Ukraine  
+20 - Georgia  
+21 - Azerbaijan  
+22 - Armenia  
+r1 - From north to south: Estonia, Latvia, Lithuania  
+
+At the end of World War Two, all of Germany's possessions were split up among the United Kingdom and France. By 1920 Africa had been entirely divided up, with most of southeast Africa being British and most of western Africa being French. As the collapse of the Ottoman Empire came to a close, the Middle East was also divided up somewhat.
