@@ -10,3 +10,5 @@ This project used the following Illustrator tools:
 * Eraser Tool
 * Type Tool
 * Artboard Tool
+
+The Actions panel was used towards the end of the project for bulk exporting, as manually exporting everything for every error grew tiresome.
